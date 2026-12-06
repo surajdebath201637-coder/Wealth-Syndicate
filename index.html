@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Beginner-friendly guides to learning digital skills and exploring online work safely.">
+  <title>My Website | Learn. Build. Earn.</title>
+  <style>
+    :root {
+      --ink: #14213d; --muted: #5b6475; --brand: #2563eb;
+      --brand-dark: #1d4ed8; --paper: #f6f8fc; --white: #fff;
+      --line: #e5eaf2; --mint: #e8f7f1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
+    a { color: inherit; }
+    .wrap { width: min(1100px, 92%); margin: auto; }
+    header { background: var(--white); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+    .nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-size: 1.25rem; font-weight: 800; text-decoration: none; letter-spacing: -.4px; }
+    .logo span { color: var(--brand); }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { text-decoration: none; color: var(--muted); font-size: .94rem; font-weight: 600; }
+    nav a:hover { color: var(--brand); }
+    .hero { padding: 78px 0 68px; background: radial-gradient(circle at 85% 20%, #dbeafe 0, transparent 30%), linear-gradient(135deg, #fff 0%, #f1f6ff 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.3fr .7fr; gap: 42px; align-items: center; }
+    .eyebrow { color: var(--brand); font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; font-size: .78rem; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -2px; margin: 14px 0 18px; }
+    .hero p { color: var(--muted); font-size: 1.12rem; max-width: 620px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+    .btn { display: inline-block; padding: 12px 19px; border-radius: 10px; text-decoration: none; font-weight: 700; }
+    .primary { background: var(--brand); color: white; }
+    .primary:hover { background: var(--brand-dark); }
+    .secondary { background: white; border: 1px solid var(--line); }
+    .hero-card { background: white; border: 1px solid var(--line); border-radius: 22px; padding: 27px; box-shadow: 0 18px 50px #1e3a8a12; }
+    .hero-card .icon { width: 52px; height: 52px; border-radius: 15px; display: grid; place-items: center; background: var(--mint); font-size: 1.6rem; }
+    .hero-card h3 { margin: 17px 0 6px; }
+    .hero-card p { font-size: .96rem; margin: 0; }
+    section { padding: 64px 0; }
+    .section-head { max-width: 650px; margin-bottom: 28px; }
+    .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 8px 0; letter-spacing: -.8px; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 23px; }
+    .card .tag { color: var(--brand); font-size: .78rem; font-weight: 800; }
+    .card h3 { margin: 9px 0; }
+    .card p { color: var(--muted); font-size: .95rem; }
+    .card a { color: var(--brand); font-weight: 700; text-decoration: none; }
+    .notice { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--brand); border-radius: 12px; padding: 20px 22px; color: var(--muted); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start; }
+    .about-grid h2 { margin-top: 0; }
+    .checklist { padding-left: 20px; color: var(--muted); }
+    .checklist li { margin: 9px 0; }
+    .contact { background: #14213d; color: white; }
+    .contact p { color: #cbd5e1; }
+    .contact a { color: white; }
+    footer { padding: 22px 0; color: var(--muted); font-size: .88rem; }
+    .footer-row { display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
+      nav { gap: 13px; }
+      .hero { padding: 54px 0; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#home">My<span>Website</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#guides">Guides</a><a href="#safety">Safety</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Learn • Build • Grow</div>
+          <h1>Learn useful skills.<br>Explore online work.</h1>
+          <p>Simple, beginner-friendly information about digital skills, online work options, and staying safe on the internet. Start by learning—there are no guaranteed earnings.</p>
+          <div class="actions">
+            <a class="btn primary" href="#guides">Explore guides</a>
+            <a class="btn secondary" href="#about">About this site</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="icon">💡</div>
+          <h3>A smart place to start</h3>
+          <p>Build real skills, check opportunities carefully, and never pay someone who promises guaranteed income.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Beginner library</div>
+          <h2>Explore learning guides</h2>
+          <p>These are starter topics. Replace each card with your own researched article as your website grows.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="tag">DIGITAL SKILLS</div>
+            <h3>Start with data entry</h3>
+            <p>Understand typing, spreadsheets, accuracy, and how to practise with sample tasks before applying for work.</p>
+            <a href="#contact">Suggest a topic →</a>
+          </article>
+          <article class="card">
+            <div class="tag">FREELANCING</div>
+            <h3>Build a beginner portfolio</h3>
+            <p>Learn how sample projects can demonstrate your skills without making unrealistic claims about experience.</p>
+            <a href="#contact">Suggest a topic →</a>
+          </article>
+          <article class="card">
+            <div class="tag">ONLINE SAFETY</div>
+            <h3>Spot online job scams</h3>
+            <p>Learn warning signs such as upfront fees, guaranteed-income promises, and requests for passwords or OTPs.</p>
+            <a href="#safety">Read safety tips →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Stay protected</div>
+          <h2>Safety comes first</h2>
+          <p>Online work can be useful to learn about, but every opportunity should be checked before sharing information or accepting work.</p>
+        </div>
+        <div class="notice">
+          <strong>Important:</strong> Never pay registration fees for a promised job, never share passwords or OTPs, and do not trust guaranteed daily-income claims. Check platform age rules. If you are under 18, involve a parent or trusted adult before creating work accounts, handling payments, or sharing personal details.
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">About us</div>
+          <h2>Welcome to My Website</h2>
+          <p style="color:var(--muted)">This website is being built to share clear, practical learning resources for people who are new to digital skills and online work.</p>
+        </div>
+        <div class="card">
+          <h3>What you can expect</h3>
+          <ul class="checklist">
+            <li>Simple explanations for beginners</li>
+            <li>Honest information—no income guarantees</li>
+            <li>Online safety and scam-awareness tips</li>
+            <li>Guides that are updated as they are researched</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow" style="color:#93c5fd">Get in touch</div>
+        <h2>Have a topic suggestion?</h2>
+        <p>Add your public contact email here only when you are ready. Do not publish your home address, phone number, passwords, or private information.</p>
+        <p><strong>Email:</strong> your-email@example.com <em>(replace this placeholder before publishing)</em></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© 2026 My Website. All rights reserved.</span>
+      <span>Learn responsibly. Stay safe online.</span>
+    </div>
+  </footer>
+</body>
+</html>
